@@ -25,3 +25,12 @@ venv/
 .ruff_cache/
 .coverage
 htmlcov/
+
+# Generated vector stores
+vectorstore/
+vector_store/
+chroma_db/
+faiss_index/
+
+# Local Streamlit secrets
+.streamlit/secrets.toml
